@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>五年级错题本整理平台</title>
+  <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="logo">
+        <div class="logo-mark">错</div>
+        <div>
+          <h1>五年级错题本</h1>
+          <p>整理错题 · 找到薄弱点 · 稳步进步</p>
+        </div>
+      </div>
+      <button class="role-badge" data-action="go-role" title="切换查看视角">
+        <span class="dot"></span><span id="roleBadge">当前：学生</span>
+      </button>
+    </header>
+
+    <nav class="nav" id="nav" aria-label="主导航"></nav>
+
+    <main class="main">
+      <section class="view" id="view-dashboard"></section>
+      <section class="view" id="view-entry"></section>
+      <section class="view" id="view-list"></section>
+      <section class="view" id="view-redo"></section>
+      <section class="view" id="view-analysis"></section>
+      <section class="view" id="view-report"></section>
+      <section class="view" id="view-ai"></section>
+      <section class="view" id="view-role"></section>
+    </main>
+
+    <footer class="footer">
+      小学五年级错题本整理平台 · 原型版 · 数据保存在本机浏览器
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-mask" id="modalMask" hidden></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/ai.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
